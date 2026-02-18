@@ -6,7 +6,7 @@ TransLingua is a high-speed, intelligent translation platform designed to bridge
 
 🚀 Key Features:
         
-	 Contextual Intelligence: Beyond word-for-word translation; understands the "why" behind the phrase.
+	    Contextual Intelligence: Beyond word-for-word translation; understands the "why" behind the phrase.
         Hybrid Connectivity: High-speed cloud processing with an automatic offline fallback.
         Multi-Modal Input: Seamlessly switch between Text, Voice, and Image (OCR) inputs.
         Real-Time Performance: Average response time of 1.38 seconds.
